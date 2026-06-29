@@ -1,0 +1,40 @@
+{
+  "name": "kong-admin-mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server for the Kong Gateway Admin API (EE & OSS). Exposes the full Admin API surface as MCP tools.",
+  "type": "module",
+  "bin": {
+    "kong-admin-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "dev": "node --import tsx src/index.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "kong",
+    "api-gateway",
+    "mcp",
+    "model-context-protocol",
+    "admin-api"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "undici": "^6.21.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
